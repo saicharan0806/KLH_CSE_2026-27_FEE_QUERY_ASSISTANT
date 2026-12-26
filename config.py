@@ -8,8 +8,11 @@ BASE_DIR = Path(__file__).resolve().parent
 # Load secret variables from the .env file in the project root
 load_dotenv(BASE_DIR / ".env")
 
-# API keys (loaded from .env, never hardcoded here)
+# API keys and LLM settings (loaded from .env, never hardcoded here)
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3.2").strip()
+OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").strip()
 
 # Folder paths for data, prompts, experiments, and vector database
 DATA_DIR = BASE_DIR / "data"

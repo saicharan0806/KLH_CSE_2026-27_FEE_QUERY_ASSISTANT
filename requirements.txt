@@ -2,3 +2,8 @@ python-dotenv
 pypdf
 transformers
 sentencepiece
+sentence-transformers
+chromadb
+langchain-google-genai
+langchain-ollama
+streamlit
